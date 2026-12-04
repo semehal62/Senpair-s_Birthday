@@ -121,6 +121,13 @@ h2{font-size:clamp(2.2rem,9.5vw,3.3rem);color:var(--rose)}
 canvas#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:10}
 :focus-visible{outline:2px solid var(--wine);outline-offset:3px}
 @media (max-height:720px){.page>.hero{height:min(38dvh,260px)} .disc{font-size:.84rem;padding:9px 14px}}
+/* Desktop: keep the growing garden in front of page content */
+@media (min-width:768px) {
+  .page > .garden {
+    z-index: 3;
+    height: 180px;
+  }
+}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 /* disclaimer pop-up */
 .modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px;background:rgba(58,42,31,.38);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);transition:opacity .7s,visibility .7s}
